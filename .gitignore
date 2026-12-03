@@ -1,0 +1,20 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+# Node / Nx (frontend/.gitignore cubre el resto)
+node_modules/
+# Secretos
+*.env
+appsettings.*.local.json
+#legacy
+*.asp
+
+# Fotos subidas en desarrollo
+backend/src/JonnyMotors.Api/media/
+
+# Capturas y caché de revisión visual
+frontend/shots/
+frontend/.taste-skill/

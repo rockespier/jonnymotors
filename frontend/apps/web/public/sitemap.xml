@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dominio POR CONFIRMAR. Regenerar si cambian servicios o marcas (site.config.ts: SERVICIOS, MARCAS). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jonnymotors.pe/es</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/servicios/planchado-pintura</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/planchado-pintura" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/planchado-pintura" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/servicios/planchado-pintura</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/planchado-pintura" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/planchado-pintura" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/servicios/mecanica</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/mecanica" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/mecanica" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/servicios/mecanica</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/mecanica" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/mecanica" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/servicios/mantenimiento</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/mantenimiento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/mantenimiento" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/servicios/mantenimiento</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/mantenimiento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/mantenimiento" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/servicios/diagnostico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/diagnostico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/diagnostico" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/servicios/diagnostico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/diagnostico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/diagnostico" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/servicios/pulido-encerado</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/pulido-encerado" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/pulido-encerado" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/servicios/pulido-encerado</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/servicios/pulido-encerado" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/servicios/pulido-encerado" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/marcas/porsche</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/porsche" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/porsche" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/marcas/porsche</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/porsche" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/porsche" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/marcas/mercedes-benz</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/mercedes-benz" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/mercedes-benz" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/marcas/mercedes-benz</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/mercedes-benz" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/mercedes-benz" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/marcas/bmw</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/bmw" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/bmw" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/marcas/bmw</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/bmw" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/bmw" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/marcas/audi</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/audi" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/marcas/audi</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/audi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/audi" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/es/marcas/toyota</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/toyota" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/toyota" />
+  </url>
+  <url>
+    <loc>https://jonnymotors.pe/en/marcas/toyota</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jonnymotors.pe/es/marcas/toyota" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jonnymotors.pe/en/marcas/toyota" />
+  </url>
+</urlset>

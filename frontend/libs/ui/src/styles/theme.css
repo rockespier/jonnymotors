@@ -1,0 +1,137 @@
+/* Jonny Motors — design system (Tailwind v4). Importar desde el styles.css de cada app. */
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/700.css';
+
+/* Escanea también las libs compartidas */
+@source '../../../';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: 'Barlow Condensed', ui-sans-serif, sans-serif;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Marca (derivada del logo) */
+  --color-brand-yellow: #ffd600;
+  --color-brand-yellow-600: #e0bb00;
+  --color-brand-blue: #1326d6;
+  --color-brand-blue-900: #050a52;
+
+  /* Superficies semánticas: cambian con el tema vía variables */
+  --color-bg: var(--jm-bg);
+  --color-surface: var(--jm-surface);
+  --color-surface-2: var(--jm-surface-2);
+  --color-fg: var(--jm-fg);
+  --color-muted: var(--jm-muted);
+  --color-line: var(--jm-line);
+  --color-accent: var(--jm-accent);
+  --color-accent-fg: var(--jm-accent-fg);
+
+  --tracking-display: 0.04em;
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --jm-bg: #f6f5f2;
+  --jm-surface: #ffffff;
+  --jm-surface-2: #eceae4;
+  --jm-fg: #0b0b0c;
+  --jm-muted: #5c5c63;
+  --jm-line: #d9d6ce;
+  --jm-accent: #0b0b0c;
+  --jm-accent-fg: #ffd600;
+  color-scheme: light;
+}
+
+.dark {
+  --jm-bg: #0a0a0b;
+  --jm-surface: #131316;
+  --jm-surface-2: #1c1c21;
+  --jm-fg: #f4f3ef;
+  --jm-muted: #9a9aa3;
+  --jm-line: #2a2a31;
+  --jm-accent: #ffd600;
+  --jm-accent-fg: #0a0a0b;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    @apply bg-bg text-fg font-sans antialiased;
+    transition: background-color 0.3s var(--ease-premium), color 0.3s var(--ease-premium);
+  }
+  h1, h2, h3, .font-display {
+    @apply font-display uppercase;
+    letter-spacing: var(--tracking-display);
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+@utility jm-btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-sm font-bold uppercase tracking-[0.12em] transition duration-200 select-none;
+  &:hover { transform: translateY(-1px); }
+  &:active { transform: translateY(0) scale(0.97); }
+  &:disabled { opacity: 0.5; pointer-events: none; }
+}
+@utility jm-btn-primary {
+  @apply jm-btn bg-accent text-accent-fg hover:brightness-110;
+}
+@utility jm-btn-ghost {
+  @apply jm-btn border border-line text-fg hover:border-fg;
+}
+@utility jm-container {
+  @apply mx-auto w-full max-w-7xl px-5 md:px-10;
+}
+
+/* ---------- Motion: respuestas al puntero (sin animaciones ligadas al scroll) ---------- */
+@utility jm-lift {
+  transition: transform 0.3s var(--ease-premium);
+  &:hover { transform: translateY(-2px); }
+}
+@utility jm-zoom {
+  @apply overflow-hidden;
+  & img { transition: transform 0.7s var(--ease-premium); }
+  &:hover img { transform: scale(1.03); }
+}
+@utility jm-link {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.35s var(--ease-premium), color 0.2s;
+  &:hover { background-size: 100% 1px; }
+}
+@utility jm-input {
+  @apply min-h-12 w-full rounded-xl border border-line bg-surface px-4 py-3 text-fg placeholder:text-muted/70 transition focus:border-accent focus:outline-none;
+}
+@utility jm-label {
+  @apply mb-2 block font-display text-xs font-bold uppercase tracking-[0.16em] text-muted;
+}
+@utility jm-eyebrow {
+  @apply font-display text-xs font-bold uppercase tracking-[0.3em] text-muted;
+}
+@utility jm-section {
+  @apply relative flex min-h-[100svh] scroll-mt-18 flex-col justify-center py-24 md:py-28;
+}
+
+/* Entrada única del hero al cargar: los hijos con data-enter-item aparecen escalonados */
+@keyframes jm-enter {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+[data-enter] [data-enter-item] {
+  animation: jm-enter 0.9s var(--ease-premium) both;
+}
+[data-enter] [data-enter-item]:nth-child(2) { animation-delay: 0.08s; }
+[data-enter] [data-enter-item]:nth-child(3) { animation-delay: 0.16s; }
+[data-enter] [data-enter-item]:nth-child(4) { animation-delay: 0.24s; }
+@keyframes jm-settle {
+  from { transform: scale(1.06); }
+  to { transform: scale(1); }
+}
+[data-enter] [data-enter-media] { animation: jm-settle 2.2s var(--ease-premium) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

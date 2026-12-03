@@ -1,0 +1,14 @@
+{
+  "name": "Jonny Motors — Mi taller",
+  "short_name": "Jonny Motors",
+  "description": "Sigue la reparación de tu auto y aprueba presupuestos.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    { "src": "assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

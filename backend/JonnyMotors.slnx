@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JonnyMotors.Api/JonnyMotors.Api.csproj" />
+    <Project Path="src/JonnyMotors.Application/JonnyMotors.Application.csproj" />
+    <Project Path="src/JonnyMotors.Domain/JonnyMotors.Domain.csproj" />
+    <Project Path="src/JonnyMotors.Infrastructure/JonnyMotors.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JonnyMotors.Tests/JonnyMotors.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/JonnyMotors.Migracion/JonnyMotors.Migracion.csproj" />
+  </Folder>
+</Solution>

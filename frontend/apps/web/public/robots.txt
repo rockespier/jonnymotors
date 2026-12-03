@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jonnymotors.pe/sitemap.xml

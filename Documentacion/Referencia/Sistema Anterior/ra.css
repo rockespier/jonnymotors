@@ -1,0 +1,181 @@
+A:visited {
+	COLOR: #0625c2; TEXT-DECORATION: none
+}
+A:link {
+	COLOR: #0625c2; TEXT-DECORATION: none
+}
+A:active {
+	COLOR: #0625c2; TEXT-DECORATION: none
+}
+A:hover {
+	COLOR: #ff0101
+}
+BODY {
+	SCROLLBAR-FACE-COLOR: #b4b4b4; FONT-SIZE: 11px; SCROLLBAR-HIGHLIGHT-COLOR: #c9c8c8; SCROLLBAR-SHADOW-COLOR: #676767; SCROLLBAR-3DLIGHT-COLOR: #878788; SCROLLBAR-ARROW-COLOR: #565656; SCROLLBAR-TRACK-COLOR: #a9a8a8; FONT-FAMILY: Verdana, Arial, Helvetica; SCROLLBAR-DARKSHADOW-COLOR: #878788; SCROLLBAR-BASE-COLOR: #878788
+}
+TABLE {
+	FONT-SIZE: 11px; FONT-FAMILY: Verdana, Arial, Helvetica
+}
+SELECT {
+	BORDER-RIGHT: #999999 1px outset; BORDER-TOP: #000000 1px outset; FONT-WEIGHT: bold; FONT-SIZE: 11px;  BORDER-LEFT: #000000 1px outset; COLOR: #666666; BORDER-BOTTOM: #cccccc 1px outset; FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #eaeaea
+}
+TEXTAREA {
+	BORDER-RIGHT: #cccccc 1px outset; BORDER-TOP: #666666 1px outset; FONT-WEIGHT: bold; FONT-SIZE: 11px;  BORDER-LEFT: #666666 1px outset; COLOR: black; BORDER-BOTTOM: #cccccc 1px outset; FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #eaeaea
+}
+INPUT
+{
+    BORDER-RIGHT: #cccccc 1px solid;
+    BORDER-TOP: #cccccc 1px solid;
+    BORDER-LEFT: #cccccc 1px solid;
+    BORDER-BOTTOM: #cccccc 1px solid;
+	FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #eaeaea    
+}
+
+.bginput {
+	BORDER-RIGHT: #cccccc 1px outset; BORDER-TOP: #666666 1px outset; FONT-WEIGHT: bold; FONT-SIZE: 11px; BACKGROUND-ATTACHMENT: fixed; BACKGROUND-IMAGE: url(http://www.terranovatrading.com/images/css/bginput.gif); BORDER-LEFT: #666666 1px outset; COLOR: black; BORDER-BOTTOM: #cccccc 1px outset; FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #eaeaea
+}
+.ButtonOn {
+	BORDER-RIGHT: red 1px outset; BORDER-TOP: yellow 1px outset; FONT-WEIGHT: bold; FONT-SIZE: 10px; BORDER-LEFT: yellow 1px outset; COLOR: #ffff66; BORDER-BOTTOM: #ff3300 1px outset; FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ff8a00
+}
+.ButtonOff {
+	BORDER-RIGHT: #666666 1px outset; BORDER-TOP: #cccccc 1px outset; FONT-WEIGHT: bold; FONT-SIZE: 10px; BORDER-LEFT: #cccccc 1px outset; COLOR: #000000; BORDER-BOTTOM: #666666 1px outset; FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #b4b4b4
+}
+.INPUT1 {
+	BORDER-RIGHT: #999999 1px outset; BORDER-TOP: #000000 1px outset; FONT-SIZE: 11px; BORDER-LEFT: #000000 1px outset; COLOR: #aaaaaa; BORDER-BOTTOM: #cccccc 1px outset; FONT-FAMILY: Tahoma, Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #333333
+}
+.button {
+	BORDER-RIGHT: #4a4a4a 1px outset; BORDER-TOP: #4a4a4a 1px outset; FONT-SIZE: 11px; BORDER-LEFT: #4a4a4a 1px outset; COLOR: #ffffff; BORDER-BOTTOM: #4a4a4a 1px outset; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #000000
+}
+.TD3D {
+	BORDER-RIGHT: #bcbcbc 2px groove; BORDER-TOP: #f4f4f4 2px groove; BORDER-LEFT: #f4f4f4 2px groove; BORDER-BOTTOM: #bcbcbc 2px groove
+}
+.TDframe {
+	BORDER-RIGHT: #4a4a4a 1px solid; BORDER-TOP: #4a4a4a 1px solid; BORDER-LEFT: #4a4a4a 1px solid; BORDER-BOTTOM: #4a4a4a 1px solid
+}
+.TDGrayframe {
+	BORDER-RIGHT: #b4b4b4 1px solid; BORDER-TOP: #b4b4b4 1px solid; BORDER-LEFT: #b4b4b4 1px solid; BORDER-BOTTOM: #b4b4b4 1px solid
+}
+.TDframeThick {
+	BORDER-RIGHT: #4a4a4a 2px solid; BORDER-TOP: #4a4a4a 2px solid; BORDER-LEFT: #4a4a4a 2px solid; BORDER-BOTTOM: #4a4a4a 2px solid
+}
+.TDframeDots {
+	BORDER-RIGHT: #4a4a4a 1px dotted; BORDER-TOP: #4a4a4a 1px dotted; BORDER-LEFT: #4a4a4a 1px dotted; BORDER-BOTTOM: #4a4a4a 1px dotted
+}
+.DotsPoll {
+	BORDER-RIGHT: #b4b4b4 1px inset; BORDER-TOP: #b4b4b4 1px inset; BORDER-LEFT: #b4b4b4 1px inset; BORDER-BOTTOM: #b4b4b4 1px inset
+}
+.DotsRight {
+	BORDER-RIGHT: #b4b4b4 1px dotted; BORDER-TOP: #b4b4b4 0px dotted; BORDER-LEFT: #b4b4b4 0px dotted; BORDER-BOTTOM: #b4b4b4 0px dotted
+}
+.DotsTop {
+	BORDER-RIGHT: #b4b4b4 0px dotted; BORDER-TOP: #b4b4b4 1px dotted; BORDER-LEFT: #b4b4b4 0px dotted; BORDER-BOTTOM: #b4b4b4 0px dotted
+}
+.DotsTopRight {
+	BORDER-RIGHT: #b4b4b4 1px dotted; BORDER-TOP: #b4b4b4 1px dotted; BORDER-LEFT: #b4b4b4 0px dotted; BORDER-BOTTOM: #b4b4b4 0px dotted
+}
+.DotsLeft {
+	BORDER-RIGHT: #b4b4b4 0px dotted; BORDER-TOP: #b4b4b4 0px dotted; BORDER-LEFT: #b4b4b4 1px dotted; BORDER-BOTTOM: #b4b4b4 0px dotted
+}
+.DotsTopLeft {
+	BORDER-RIGHT: #b4b4b4 0px dotted; BORDER-TOP: #b4b4b4 1px dotted; BORDER-LEFT: #b4b4b4 1px dotted; BORDER-BOTTOM: #b4b4b4 0px dotted
+}
+.DotsBottom {
+	BORDER-RIGHT: #b4b4b4 0px dotted; BORDER-TOP: #b4b4b4 0px dotted; BORDER-LEFT: #b4b4b4 0px dotted; BORDER-BOTTOM: #b4b4b4 1px dotted
+}
+.DotsBottomRight {
+	BORDER-RIGHT: #b4b4b4 1px dotted; BORDER-TOP: #b4b4b4 0px dotted; BORDER-LEFT: #b4b4b4 0px dotted; BORDER-BOTTOM: #b4b4b4 1px dotted
+}
+.DotsBottomLeft {
+	BORDER-RIGHT: #b4b4b4 0px dotted; BORDER-TOP: #b4b4b4 0px dotted; BORDER-LEFT: #b4b4b4 1px dotted; BORDER-BOTTOM: #b4b4b4 1px dotted
+}
+.BorderTop {
+	BORDER-RIGHT: #4a4a4a 0px solid; BORDER-TOP: #4a4a4a 1px solid; BORDER-LEFT: #4a4a4a 0px solid; BORDER-BOTTOM: #4a4a4a 0px solid
+}
+.BorderRight {
+	BORDER-RIGHT: #4a4a4a 1px solid; BORDER-TOP: #4a4a4a 0px solid; BORDER-LEFT: #4a4a4a 0px solid; BORDER-BOTTOM: #4a4a4a 0px solid
+}
+.BorderBottom {
+	BORDER-RIGHT: #4a4a4a 0px solid; BORDER-TOP: #4a4a4a 0px solid; BORDER-LEFT: #4a4a4a 0px solid; BORDER-BOTTOM: #4a4a4a 1px solid
+}
+.BorderLeft {
+	BORDER-RIGHT: #4a4a4a 0px solid; BORDER-TOP: #4a4a4a 0px solid; BORDER-LEFT: #4a4a4a 1px solid; BORDER-BOTTOM: #4a4a4a 0px solid
+}
+.BorderTopLeft {
+	BORDER-RIGHT: #4a4a4a 0px solid; BORDER-TOP: #4a4a4a 1px solid; BORDER-LEFT: #4a4a4a 1px solid; BORDER-BOTTOM: #4a4a4a 0px solid
+}
+.BorderTopRight {
+	BORDER-RIGHT: #4a4a4a 1px solid; BORDER-TOP: #4a4a4a 1px solid; BORDER-LEFT: #4a4a4a 0px solid; BORDER-BOTTOM: #4a4a4a 0px solid
+}
+.BorderBottomLeft {
+	BORDER-RIGHT: #4a4a4a 0px solid; BORDER-TOP: #4a4a4a 0px solid; BORDER-LEFT: #4a4a4a 1px solid; BORDER-BOTTOM: #4a4a4a 1px solid
+}
+.BorderBottomRight {
+	BORDER-RIGHT: #4a4a4a 1px solid; BORDER-TOP: #4a4a4a 0px solid; BORDER-LEFT: #4a4a4a 0px solid; BORDER-BOTTOM: #4a4a4a 1px solid
+}
+.TitleBlack {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; FILTER: progid:DXImageTransform.Microsoft.dropShadow (OffX='2', OffY='2', Color='#DADADA', Positive='true'); COLOR: #000000; FONT-FAMILY: tahoma,verdana,arial,helvetica,sans-serif
+}
+.TitleGrey {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; FILTER: progid:DXImageTransform.Microsoft.dropShadow (OffX='2', OffY='2', Color='#DADADA', Positive='true'); COLOR: #919191; FONT-FAMILY: tahoma,verdana,arial,helvetica,sans-serif
+}
+.TitleOrange {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; FILTER: progid:DXImageTransform.Microsoft.dropShadow (OffX='2', OffY='2', Color='#E0E0E0', Positive='true'); COLOR: #ff8a00; FONT-FAMILY: tahoma,verdana,arial,helvetica,sans-serif
+}
+.TitleWhite {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; FILTER: progid:DXImageTransform.Microsoft.dropShadow (OffX='2', OffY='2', Color='#FFFFFF', Positive='true'); COLOR: #ffffff; FONT-FAMILY: tahoma,verdana,arial,helvetica,sans-serif
+}
+.Disclaimer {
+	FONT-WEIGHT: normal; FONT-SIZE: 10px; COLOR: #666666; FONT-FAMILY: verdana,arial,helvetica,sans-serif
+}
+#grey A:link {
+	COLOR: black; TEXT-DECORATION: none
+}
+#grey A:visited {
+	COLOR: black; TEXT-DECORATION: none
+}
+#grey A:active {
+	COLOR: black; TEXT-DECORATION: none
+}
+#grey A:hover {
+	COLOR: #ff6600
+}
+#orange A:link {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+#orange A:visited {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+#orange A:active {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+#orange A:hover {
+	COLOR: #ffffff
+}
+#scroll {
+	Z-INDEX: -1; WIDTH: 1em; BOTTOM: 0px; POSITION: absolute; TOP: 0px
+}
+.photo_TopLeft {
+	float: left;
+	margin-right: 10px;
+	border: 1px solid #000000;
+	margin-bottom: 5px;
+}
+.photo_Left {
+	float: left;
+	margin-top: 10px;
+	margin-right: 10px;
+	margin-bottom: 5px;
+	border: 1px solid #000000;
+}
+.text_form_index {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #FFFFFF;
+	text-align: center;
+}
+.photoTopRigth {
+	float: right;
+	margin-bottom: 5px;
+	margin-left: 10px;
+	border: 1px solid #000000;
+}
